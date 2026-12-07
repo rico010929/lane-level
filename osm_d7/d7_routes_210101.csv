@@ -1,0 +1,101 @@
+rel_id,network,ref,label,direction,name,n_way_members
+136154,US:I,405,I-405,N,I 405 (CA northbound),467
+146933,US:I,5 Truck,I-5 Truck,south,I 5 (CA truck southbound),30
+146934,US:I,5 Truck,I-5 Truck,north,I 5 (CA truck northbound),23
+151621,US:CA,57,SR-57,north,57 (northbound),130
+151622,US:CA,57,SR-57,south,57 (southbound),120
+151628,US:CA,91,SR-91,W,91 (westbound),249
+151632,US:CA,91,SR-91,E,91 (eastbound),266
+151658,US:CA,22,SR-22,east,22 (eastbound),102
+151665,US:CA,22,SR-22,W,22 (westbound),100
+151671,US:CA,55,SR-55,N,55 (northbound),114
+151673,US:CA,55,SR-55,S,55 (southbound),107
+151682,US:CA,133,SR-133,N,133 (northbound),112
+151687,US:CA,133,SR-133,S,133 (southbound),111
+151690,US:I,405,I-405,S,I 405 (CA southbound),506
+151738,US:CA,73,SR-73,N,73 (northbound),57
+151742,US:CA,73,SR-73,S,73 (southbound),61
+151827,US:CA,261,SR-261,N,261 (northbound),14
+151828,US:CA,261,SR-261,S,261 (southbound),7
+151830,US:CA,241,SR-241,S,241 (southbound),55
+151832,US:CA,241,SR-241,N,241 (northbound),59
+151835,US:CA,71,SR-71,N,71 (northbound),55
+151836,US:CA,71,SR-71,S,71 (southbound),46
+153563,US:I,605,I-605,N,I 605 (CA northbound),136
+153564,US:I,605,I-605,S,I 605 (CA southbound),134
+155913,US:CA,60,SR-60,W,60 (westbound),248
+155931,US:CA,60,SR-60,E,60 (eastbound),253
+156504,US:CA,1,SR-1,,1 (super),0
+157956,US:I,105,I-105,W,I 105 (CA westbound),102
+157963,US:I,105,I-105,E,I 105 (CA eastbound),90
+157968,US:I,710,I-710,S,I-710 (CA southbound),127
+157969,US:I,710,I-710,N,I-710 (CA northbound),110
+157972,US:I,210,I-210,W,I 210 (CA westbound),211
+157973,US:I,210,I-210,E,I 210 (CA eastbound),195
+157985,US:CA,134,SR-134,W,134 (westbound),78
+157986,US:CA,134,SR-134,E,134 (eastbound),74
+157987,US:CA,118,SR-118,W,118 (westbound),155
+157988,US:CA,118,SR-118,E,118 (eastbound),141
+157989,US:CA,14,SR-14,S,14 (southbound),136
+157990,US:CA,14,SR-14,N,14 (northbound),134
+157999,US:CA,23,SR-23,S,23 (southbound),87
+158000,US:CA,23,SR-23,N,23 (northbound),104
+158669,US:CA,210,SR-210,E,210 (eastbound),130
+158671,US:CA,210,SR-210,W,210 (westbound),123
+273982,US:CA,39,SR-39,,,879
+286906,US:I,605,I-605,,I 605 (super),0
+309761,US:CA,126,SR-126,,,123
+309766,US:I,110,I-110,North,I 110 (CA northbound),134
+309768,US:I,110,I-110,South,I 110 (CA southbound),124
+309992,US:CA,170,SR-170,North,170 (northbound),42
+309993,US:CA,170,SR-170,South,170 (southbound),40
+319436,US:CA,110,SR-110,south,110 (southbound),81
+319437,US:CA,110,SR-110,north,110 (northbound),75
+319538,US:CA,2,SR-2,,,436
+324392,US:CA,27,SR-27,,,234
+324682,US:CA,33,SR-33,,,377
+325714,US:CA,19,SR-19,,,215
+325937,US:CA,90,SR-90,,90 (east section),321
+326011,US:CA,90,SR-90,east,90 (eastbound),21
+326012,US:CA,90,SR-90,west,90 (westbound),22
+336614,US:I,10,I-10,,I 10 (super),0
+349534,US:CA,142,SR-142,,,103
+349553,US:CA,72,SR-72,,,242
+349578,US:CA,18,SR-18,,,315
+349640,US:CA,138,SR-138,,,227
+356011,US:CA,192,SR-192,,,42
+356561,US:CA,150,SR-150,,,51
+357315,US:CA,47,SR-47,,,150
+357321,US:CA,103,SR-103,,,24
+357734,US:CA,34,SR-34,,,22
+358017,US:CA,107,SR-107,,,151
+358066,US:CA,213,SR-213,,,327
+1004534,US:I,10,I-10,,I 10 (AZ),0
+1166342,US:US,US 101 BUS,US-US 101 BUS,,"US 101 Business (Ventura, CA)",59
+2119804,US:CA,66,SR-66,,,607
+2119805,US:CA,83,SR-83,,,167
+2297474,US:I,5,I-5,south,I 5 (CA) (South),1299
+2313084,US:I,5,I-5,north,I 5 (CA) (North),1327
+2329642,US:I,5,I-5,,I 5 (super),0
+2330918,US:I,210,I-210,,I 210 (CA super),0
+2330919,US:CA,210,SR-210,,,0
+2396185,US:I,10,I-10,east,I 10 (CA) (East),523
+2396186,US:I,10,I-10,west,I 10 (CA) (West),577
+2444877,US:I,405 Truck,I-405 Truck,north,I 405 (CA truck northbound),5
+2444878,US:I,405 Truck,I-405 Truck,south,I 405 (CA truck southbound),3
+2453566,US:CA,1,SR-1,,1 (Dana Point - Ventura),2171
+2453569,US:CA,1,SR-1,,1 (Las Cruces - San Francisco),1135
+2453571,US:CA,1,SR-1,,1 (State Beaches - Seacliff),15
+2469307,US:CA,232,SR-232,,,20
+2470826,US:CA,14 Truck,SR-14 Truck,,,13
+2810807,US:CA,14U,SR-14U,,,8
+3332620,US:I,10,I-10,east,I-10 (AZ) (East),634
+3332621,US:I,10,I-10,west,I-10 (AZ) (West),623
+5562367,US:CA,2,SR-2,north,2 (northbound),48
+5562601,US:CA,2,SR-2,south,2 (southbound),50
+5659132,US:CA,33,SR-33,north,Ojai Freeway (Northbound),25
+5659133,US:CA,33,SR-33,south,Ojai Freeway (Southbound),1
+5661228,US:CA,126,SR-126,east,Santa Paula Freeway (Eastbound),22
+5661229,US:CA,126,SR-126,west,Santa Paula Freeway (Westbound),22
+9844055,US:CA,CA 187,SR-CA 187,,CA 187,6
+10401129,US:I,405,I-405,,I 405 (CA),0

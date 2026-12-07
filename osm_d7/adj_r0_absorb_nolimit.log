@@ -1,0 +1,48 @@
+[meta] D7 sensors=1,859
+[load] layer=edges rows=511,539 cols=['u', 'v', 'key', 'reversed', 'route_dir', 'highway', 'ref', 'name', 'oneway', 'lanes', 'maxspeed', 'osmid', 'seq', 'length', 'oneway_implied', 'reversible', 'routes', 'bridge', 'layer', 'turn_lanes', 'lanes_forward', 'lanes_backward', 'turn_lanes_backward', 'turn_lanes_forward', 'hov', 'hov_lanes', 'destination', 'destination_ref', 'placement', 'destination_lanes', 'change_lanes', 'access', 'junction', 'tunnel', 'toll', 'geometry']
+[load] graph rows=85,443 route_cols=['ref', 'routes'] way_col=osmid u/v=True
+[load] segments=85,443 (align 후보 31,457) nodes=84,210
+{
+  "mode": "absorb",
+  "n_sensors": 1859,
+  "align": {
+    "dist_median": 2.444803003107017,
+    "dist_p90": 6.292239478506231,
+    "dist_max": 22.659392581202717,
+    "n_over_20m": 2,
+    "skipped_by_route": 5,
+    "t_clamped": 0,
+    "clamped_at_junction": 0,
+    "sensors_sharing_node": 290
+  },
+  "physical": {
+    "edges": 3143,
+    "out_deg_counts": {
+      "0": 13,
+      "1": 1091,
+      "2": 450,
+      "3": 177,
+      "4": 75,
+      "5": 26,
+      "6": 9,
+      "7": 12,
+      "8": 4,
+      "10": 1,
+      "11": 1
+    },
+    "no_downstream": 13,
+    "no_upstream": 12,
+    "components": 1,
+    "largest_component": 1859,
+    "by_category": {
+      "same_route_same_dir": 2592,
+      "other_route": 435,
+      "same_route_opp_dir": 116
+    },
+    "path_median_by_category": {
+      "other_route": 2394.0,
+      "same_route_opp_dir": 756.0,
+      "same_route_same_dir": 569.0
+    }
+  }
+}

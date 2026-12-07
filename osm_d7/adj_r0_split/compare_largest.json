@@ -1,0 +1,83 @@
+{
+  "nodes": 1859,
+  "largest_edges": 53347,
+  "r0_replica_edges": 12529,
+  "r0_physical_edges": 2869,
+  "replica": {
+    "common": 12465,
+    "only_largest": 40882,
+    "only_r0": 64,
+    "jaccard": 0.233,
+    "w_corr": 0.934,
+    "dist_common": {
+      "largest_med": 2886,
+      "r0_med": 2819,
+      "abs_diff_med": 1,
+      "within_10pct": 0.928
+    }
+  },
+  "replica_by_category": [
+    {
+      "category": "same_dir",
+      "largest": 14010,
+      "r0": 8445,
+      "common": 8413,
+      "only_largest": 5597,
+      "only_r0": 32,
+      "largest_w_med": 0.548,
+      "r0_w_med": 0.796
+    },
+    {
+      "category": "opp_dir",
+      "largest": 17804,
+      "r0": 585,
+      "common": 574,
+      "only_largest": 17230,
+      "only_r0": 11,
+      "largest_w_med": 0.271,
+      "r0_w_med": 0.137
+    },
+    {
+      "category": "other_route",
+      "largest": 21533,
+      "r0": 3499,
+      "common": 3478,
+      "only_largest": 18055,
+      "only_r0": 21,
+      "largest_w_med": 0.129,
+      "r0_w_med": 0.381
+    }
+  ],
+  "only_largest_reason": {
+    "r0_no_path": 40882,
+    "r0_path_too_long": 0
+  },
+  "physical": {
+    "in_largest": 2581,
+    "not_in_largest": 288,
+    "ratio": 0.9,
+    "largest_w_med_on_physical": 0.95
+  },
+  "physical_by_category": [
+    {
+      "category": "same_dir",
+      "physical": 2308,
+      "in_largest": 2157
+    },
+    {
+      "category": "opp_dir",
+      "physical": 66,
+      "in_largest": 52
+    },
+    {
+      "category": "other_route",
+      "physical": 495,
+      "in_largest": 372
+    }
+  ],
+  "largest_opp_dir_lt1km": {
+    "n": 46,
+    "in_r0_replica": 22
+  },
+  "node_jaccard_median": 0.235
+}

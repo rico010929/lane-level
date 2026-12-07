@@ -1,0 +1,121 @@
+{
+  "pbf": "osm_pbf\\socal-210101.osm.pbf",
+  "pbf_timestamp": "2021-01-01T21:42:03Z",
+  "tag": "210101",
+  "bbox": {
+    "south": 33.67685992792793,
+    "north": 34.78185107207207,
+    "west": -119.55788192538861,
+    "east": -117.60812407461138
+  },
+  "buffer_km": 8.0,
+  "classes": [
+    "motorway",
+    "motorway_link",
+    "trunk",
+    "trunk_link",
+    "primary",
+    "primary_link",
+    "secondary",
+    "secondary_link"
+  ],
+  "implied_oneway": [
+    "motorway",
+    "motorway_link"
+  ],
+  "route_networks": {
+    "US:I": "I",
+    "US:US": "US",
+    "US:CA": "SR"
+  },
+  "sensors": {
+    "n_sensors": 4899,
+    "n_missing_latlon": 5,
+    "type_counts": {
+      "ML": 1921,
+      "OR": 1089,
+      "HV": 866,
+      "FR": 782,
+      "FF": 209,
+      "CD": 32
+    }
+  },
+  "osmium": "",
+  "built_at": "2026-10-19T06:05:40+0900",
+  "elapsed_s": 116,
+  "stats": {
+    "nodes": 352564,
+    "edges": 511539,
+    "ways": 109601,
+    "route_relations": {
+      "US:US": 23,
+      "US:I": 51,
+      "US:CA": 152
+    },
+    "by_highway": {
+      "secondary": {
+        "edges": 215768,
+        "km": 8892.9,
+        "lanes_coverage": 0.509,
+        "route_dir_coverage": 0.0,
+        "implied_oneway_edges": 0
+      },
+      "primary": {
+        "edges": 187710,
+        "km": 7231.4,
+        "lanes_coverage": 0.703,
+        "route_dir_coverage": 0.0,
+        "implied_oneway_edges": 0
+      },
+      "motorway": {
+        "edges": 31457,
+        "km": 2911.0,
+        "lanes_coverage": 0.988,
+        "route_dir_coverage": 0.29,
+        "implied_oneway_edges": 23
+      },
+      "motorway_link": {
+        "edges": 53986,
+        "km": 1829.3,
+        "lanes_coverage": 0.534,
+        "route_dir_coverage": 0.0,
+        "implied_oneway_edges": 3
+      },
+      "trunk": {
+        "edges": 7383,
+        "km": 558.4,
+        "lanes_coverage": 0.958,
+        "route_dir_coverage": 0.006,
+        "implied_oneway_edges": 0
+      },
+      "primary_link": {
+        "edges": 8211,
+        "km": 115.7,
+        "lanes_coverage": 0.459,
+        "route_dir_coverage": 0.0,
+        "implied_oneway_edges": 0
+      },
+      "tertiary": {
+        "edges": 2574,
+        "km": 54.8,
+        "lanes_coverage": 0.865,
+        "route_dir_coverage": 0.0,
+        "implied_oneway_edges": 0
+      },
+      "secondary_link": {
+        "edges": 3435,
+        "km": 47.1,
+        "lanes_coverage": 0.363,
+        "route_dir_coverage": 0.0,
+        "implied_oneway_edges": 0
+      },
+      "trunk_link": {
+        "edges": 1015,
+        "km": 21.2,
+        "lanes_coverage": 0.62,
+        "route_dir_coverage": 0.0,
+        "implied_oneway_edges": 0
+      }
+    }
+  }
+}

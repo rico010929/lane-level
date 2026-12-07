@@ -1,0 +1,64 @@
+{
+  "mode": "split",
+  "n_sensors": 1859,
+  "align": {
+    "dist_median": 2.444803003107017,
+    "dist_p90": 6.292239478506231,
+    "dist_max": 22.659392581202717,
+    "n_over_20m": 2,
+    "skipped_by_route": 5,
+    "t_clamped": 0,
+    "clamped_at_junction": 0,
+    "sensors_sharing_node": 0
+  },
+  "largest": {
+    "edges": 12529,
+    "mean_out_deg": 6.739644970414201,
+    "max_out_deg": 25,
+    "one_way_pairs": 12473,
+    "isolated": 16,
+    "components": 25,
+    "largest_component": 1797,
+    "by_category": {
+      "same_route_same_dir": 8445,
+      "other_route": 3499,
+      "same_route_opp_dir": 585
+    },
+    "w_median_by_category": {
+      "other_route": 0.381,
+      "same_route_opp_dir": 0.137,
+      "same_route_same_dir": 0.796
+    }
+  },
+  "physical": {
+    "edges": 2869,
+    "out_deg_counts": {
+      "0": 16,
+      "1": 1316,
+      "2": 291,
+      "3": 115,
+      "4": 53,
+      "5": 33,
+      "6": 16,
+      "7": 10,
+      "8": 3,
+      "9": 2,
+      "10": 3,
+      "11": 1
+    },
+    "no_downstream": 16,
+    "no_upstream": 13,
+    "components": 1,
+    "largest_component": 1859,
+    "by_category": {
+      "same_route_same_dir": 2308,
+      "other_route": 495,
+      "same_route_opp_dir": 66
+    },
+    "path_median_by_category": {
+      "other_route": 3348.0,
+      "same_route_opp_dir": 1758.0,
+      "same_route_same_dir": 886.0
+    }
+  }
+}

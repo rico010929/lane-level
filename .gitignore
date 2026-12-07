@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# 큰 원본 데이터 (GitHub 100MB 제한 초과) — 별도로 옮기거나 다시 받기
+osm_pbf/*.pbf
+ca_rn_adj.npy
+osm_d7/*.graphml
+osm_d7/*.gpkg
+
+# 다시 만들 수 있는 n×n 밀집 행렬 (각 28MB)
+osm_d7/**/dist_r0_*.npy
+osm_d7/**/adj_r0_largest.npy

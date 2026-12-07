@@ -1,0 +1,223 @@
+﻿ID,Fwy,my,n_other,others
+767585,SR2-E,860695122|ref=CA 2|lanes=5|hov=None|acc=None|toll=None|Glendale Freeway|8m,0,
+718064,SR2-W,36040731|ref=CA 2|lanes=4|hov=None|acc=None|toll=None|Glendale Freeway|1m,1,33411137|ref=CA 2|lanes=4|hov=None|acc=None|toll=None|Glendale Freeway|21m
+718072,SR2-W,692514666|ref=CA 2|lanes=4|hov=None|acc=None|toll=None|Glendale Freeway|1m,2,36040742|ref=CA 2|lanes=4|hov=None|acc=None|toll=None|Glendale Freeway|12m ; 864049215|ref=CA 2|lanes=4|hov=None|acc=None|toll=None|Glendale Freeway|24m
+718076,SR2-W,861037667|ref=CA 2|lanes=4|hov=None|acc=None|toll=None|Glendale Freeway|2m,0,
+716923,I5-N,862573275|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|7m,1,32296469|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|22m
+716925,I5-N,32296824|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|2m,2,866201289|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|9m ; 32296828|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|24m
+716973,I5-N,31978310|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|0m,1,31978309|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|20m
+717000,I5-N,866329678|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|0m,0,
+759617,I5-N,27117662|ref=I 5|lanes=4|hov=lane|acc=None|toll=None|Golden State Freeway|1m,1,557419733|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|24m
+775535,I5-N,401669905|ref=None|lanes=1|hov=designated|acc=hov|toll=None|Golden State Freeway|6m,2,146224120|ref=None|lanes=1|hov=designated|acc=hov|toll=None|Golden State Freeway|14m ; 32339401|ref=I 5|lanes=7|hov=None|acc=None|toll=None|Golden State Freeway|19m
+759648,I5-N,32339888|ref=I 5|lanes=5|hov=None|acc=None|toll=None|Golden State Freeway|0m,0,
+759666,I5-N,32656631|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|6m,0,
+716906,I5-S,32213085|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|14m,3,640337938|ref=I 5|lanes=3|hov=None|acc=None|toll=None|Santa Ana Freeway|16m ; 159005718|ref=I 5|lanes=3|hov=None|acc=None|toll=None|Santa Ana Freeway|16m ; 159005727|ref=I 5|lanes=3|hov=None|acc=None|toll=None|Santa Ana Freeway|18m
+716920,I5-S,866284025|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|4m,1,32296294|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|22m
+716939,I5-S,148252606|ref=I 5;I 10|lanes=5|hov=None|acc=None|toll=None|Golden State Freeway|0m,1,864570356|ref=I 5;I 10|lanes=5|hov=None|acc=None|toll=None|Golden State Freeway|22m
+716941,I5-S,29687766|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|0m,2,29687767|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|0m ; 404280186|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|22m
+716955,I5-S,26597146|ref=I 5|lanes=3|hov=None|acc=None|toll=None|Golden State Freeway|4m,1,26597145|ref=I 5|lanes=3|hov=None|acc=None|toll=None|Golden State Freeway|4m
+718375,I5-S,124100062|ref=I 5|lanes=3|hov=None|acc=None|toll=None|Golden State Freeway|1m,0,
+716960,I5-S,403194971|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|4m,0,
+764417,I5-S,28825386|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|21m,0,
+716965,I5-S,28825386|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|4m,0,
+759772,I5-S,31978304|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|10m,1,32007098|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|21m
+759858,I5-S,402202196|ref=I 5|lanes=6|hov=None|acc=None|toll=None|Golden State Freeway|0m,2,146227274|ref=I 5|lanes=7|hov=None|acc=None|toll=None|Golden State Freeway|4m ; 402205533|ref=I 5|lanes=6|hov=None|acc=None|toll=None|Golden State Freeway|22m
+759172,I5-S,32339223|ref=I 5|lanes=5|hov=None|acc=None|toll=None|Golden State Freeway|9m,1,24962625|ref=I 5|lanes=4|hov=None|acc=None|toll=None|Golden State Freeway|19m
+717020,I10-E,148252725|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|1m,1,27165235|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|18m
+763963,I10-E,48120451|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|4m,1,48120437|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|23m
+764249,I10-E,48120451|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|5m,1,48120437|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|24m
+717028,I10-E,48120433|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|7m,0,
+716047,I10-E,48120433|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|4m,1,48120442|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|24m
+763346,I10-E,124165221|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|4m,1,398202972|ref=I 10|lanes=1|hov=None|acc=None|toll=None|Santa Monica Freeway|11m
+716057,I10-E,124165221|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|4m,1,25448165|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|20m
+717039,I10-E,25448170|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|8m,1,124165221|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|8m
+737184,I10-E,148356735|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|11m,1,25655134|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|11m
+717042,I10-E,25655134|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|11m,3,404213057|ref=I 10|lanes=1|hov=None|acc=None|toll=None|Santa Monica Freeway|12m ; 25448180|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|16m ; 25655139|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|17m
+718335,I10-E,51538574|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|1m,2,25448198|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|21m ; 674189144|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|25m
+764026,I10-E,51538573|ref=I 10|lanes=3|hov=None|acc=None|toll=None|Santa Monica Freeway|1m,1,148238652|ref=I 10|lanes=3|hov=None|acc=None|toll=None|Santa Monica Freeway|23m
+759385,I10-E,51538573|ref=I 10|lanes=3|hov=None|acc=None|toll=None|Santa Monica Freeway|2m,3,124165209|ref=I 10|lanes=3|hov=None|acc=None|toll=None|Santa Monica Freeway|17m ; 25655155|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|18m ; 148252739|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|22m
+765451,I10-E,30810026|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|3m,2,30810027|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|9m ; 27341292|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|22m
+717075,I10-E,27341283|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|0m,1,27341285|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|11m
+717105,I10-E,866562614|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|1m,1,32455708|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|12m
+717110,I10-E,30854740|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|1m,1,30854744|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|11m
+717131,I10-E,24759576|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|2m,1,608730951|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|13m
+717133,I10-E,608730948|ref=I 10;I 10S|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|7m,0,
+717136,I10-E,608730949|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|4m,1,24707226|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|8m
+764244,I10-W,48120437|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|5m,1,48120451|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|25m
+773647,I10-W,48120437|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|2m,1,48120451|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|24m
+717026,I10-W,48120445|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|2m,1,48120433|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|25m
+717029,I10-W,48120445|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|3m,1,48120433|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|24m
+763330,I10-W,124165196|ref=I 10|lanes=5|hov=None|acc=None|toll=None|Santa Monica Freeway|3m,0,
+717036,I10-W,867203417|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|4m,1,51805333|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|17m
+776177,I10-W,867203417|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|3m,1,51805333|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|22m
+717040,I10-W,867203418|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|3m,1,51805333|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|13m
+717041,I10-W,51538569|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|10m,1,519513913|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|19m
+716063,I10-W,51538571|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|3m,3,51538570|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|14m ; 148356716|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|20m ; 25655134|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|24m
+717043,I10-W,25655169|ref=I 10|lanes=5|hov=None|acc=None|toll=None|Santa Monica Freeway|0m,3,865334407|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|11m ; 47307895|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|20m ; 25655140|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|24m
+768598,I10-W,674189144|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|4m,1,519494394|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|17m
+717045,I10-W,148252739|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|9m,1,148252757|ref=I 10|lanes=2|hov=None|acc=None|toll=None|Santa Monica Freeway|24m
+759289,I10-W,148238652|ref=I 10|lanes=3|hov=None|acc=None|toll=None|Santa Monica Freeway|14m,1,25655158|ref=I 10|lanes=4|hov=None|acc=None|toll=None|Santa Monica Freeway|18m
+717052,I10-W,35763692|ref=CA 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|1m,1,865254172|ref=I 10|lanes=3|hov=None|acc=None|toll=None|None|21m
+718332,I10-W,124100089|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|4m,0,
+717071,I10-W,124100091|ref=I 10|lanes=3|hov=None|acc=None|toll=None|San Bernardino Freeway|15m,1,30810030|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|21m
+716076,I10-W,124100086|ref=I 10|lanes=6|hov=None|acc=None|toll=None|San Bernardino Freeway|1m,1,148257324|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|16m
+716088,I10-W,30810034|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|8m,2,30810030|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|9m ; 24706993|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|22m
+717079,I10-W,27341291|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|1m,2,27341292|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|9m ; 30810027|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|24m
+717101,I10-W,30854754|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|25m,1,606916024|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|13m
+717073,I10-W,30810034|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|3m,3,30810033|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|8m ; 30810030|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|14m ; 30810031|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|16m
+716091,I10-W,865316514|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|0m,1,27341292|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|10m
+717081,I10-W,865288491|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|1m,2,32455000|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|9m ; 27341285|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|24m
+717087,I10-W,32455004|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|1m,2,32455000|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|10m ; 27341285|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|25m
+717091,I10-W,867318481|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|0m,2,32455714|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|10m ; 32454992|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|25m
+716101,I10-W,867318482|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|3m,1,32455714|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|12m
+717095,I10-W,32455683|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|3m,1,32455714|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|15m
+717112,I10-W,62676624|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|0m,1,62676659|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|9m
+717108,I10-W,30854754|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|5m,1,30854750|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|14m
+717116,I10-W,62676650|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|4m,1,62676586|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|15m
+717119,I10-W,866327526|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|5m,1,31532450|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|22m
+717121,I10-W,31532454|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|8m,1,31532450|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|18m
+717125,I10-W,24759592|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|7m,1,44555660|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|18m
+717129,I10-W,866978020|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|8m,1,123008631|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|19m
+717134,I10-W,866978021|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|3m,1,123008631|ref=I 10S|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|14m
+717139,I10-W,44555645|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|2m,1,123008639|ref=None|lanes=1|hov=designated|acc=None|toll=None|I-10 Metro ExpressLanes|11m
+717226,I10-W,608730924|ref=I 10|lanes=4|hov=None|acc=None|toll=None|San Bernardino Freeway|3m,1,608730925|ref=I 10|lanes=5|hov=None|acc=None|toll=None|San Bernardino Freeway|21m
+764318,SR14-N,44860173|ref=CA 14|lanes=4|hov=lane|acc=None|toll=None|Antelope Valley Freeway|2m,1,44854511|ref=CA 14|lanes=4|hov=lane|acc=None|toll=None|Antelope Valley Freeway|25m
+766740,SR14-N,31018021|ref=CA 14|lanes=3|hov=lane|acc=None|toll=None|Antelope Valley Freeway|3m,1,31018047|ref=CA 14|lanes=3|hov=lane|acc=None|toll=None|Antelope Valley Freeway|18m
+764290,SR14-S,30657173|ref=CA 14|lanes=4|hov=lane|acc=None|toll=None|Antelope Valley Freeway|1m,3,44804948|ref=CA 14|lanes=4|hov=lane|acc=None|toll=None|Antelope Valley Freeway|10m ; 5004120|ref=CA 14|lanes=4|hov=None|acc=None|toll=None|Antelope Valley Freeway|20m ; 44804951|ref=CA 14|lanes=4|hov=lane|acc=None|toll=None|Antelope Valley Freeway|21m
+764297,SR14-S,44860175|ref=CA 14|lanes=4|hov=lane|acc=None|toll=None|Antelope Valley Freeway|15m,0,
+763590,SR57-S,123541472|ref=CA 57|lanes=5|hov=lane|acc=None|toll=None|Orange Freeway|8m,0,
+717294,SR60-W,149327541|ref=CA 60|lanes=5|hov=None|acc=None|toll=None|Pomona Freeway|4m,1,864073002|ref=CA 60|lanes=4|hov=None|acc=None|toll=None|Pomona Freeway|24m
+717355,SR60-W,172607642|ref=CA 60|lanes=5|hov=lane|acc=None|toll=None|Pomona Freeway|3m,1,866997553|ref=CA 60|lanes=5|hov=lane|acc=None|toll=None|Pomona Freeway|25m
+774125,SR60-W,34616081|ref=CA 60A|lanes=None|hov=None|acc=None|toll=None|None|1m,2,35781690|ref=CA 60|lanes=5|hov=lane|acc=None|toll=None|Pomona Freeway|1m ; 608730941|ref=CA 60|lanes=5|hov=lane|acc=None|toll=None|Pomona Freeway|22m
+717361,SR60-W,35781690|ref=CA 60|lanes=5|hov=lane|acc=None|toll=None|Pomona Freeway|17m,2,34616081|ref=CA 60A|lanes=None|hov=None|acc=None|toll=None|None|2m ; 608730941|ref=CA 60|lanes=5|hov=lane|acc=None|toll=None|Pomona Freeway|22m
+766602,SR60-W,532655865|ref=CA 60|lanes=5|hov=None|acc=None|toll=None|Pomona Freeway|11m,1,532655868|ref=CA 60|lanes=5|hov=None|acc=None|toll=None|Pomona Freeway|15m
+766622,SR60-W,531286689|ref=CA 60|lanes=5|hov=None|acc=None|toll=None|Pomona Freeway|4m,0,
+775101,SR71-N,185930018|ref=CA 71|lanes=2|hov=None|acc=None|toll=None|Chino Valley Freeway|2m,1,179302015|ref=CA 71|lanes=2|hov=None|acc=None|toll=None|Chino Valley Freeway|15m
+717383,SR91-E,28908885|ref=CA 91|lanes=5|hov=lane|acc=None|toll=None|Gardena Freeway|6m,1,28908666|ref=CA 91|lanes=5|hov=lane|acc=None|toll=None|Gardena Freeway|25m
+776480,US101-N,581407418|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|2m,4,581407415|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|5m ; 670919152|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|15m ; 120111293|ref=US 101|lanes=5|hov=None|acc=None|toll=None|Santa Ana Freeway|15m
+717447,US101-N,148252631|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|3m,1,226640533|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|20m
+717452,US101-N,31590081|ref=US 101;CA 2|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|16m,1,864553496|ref=US 101;CA 2|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|24m
+717456,US101-N,120230887|ref=US 101;CA 2|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|10m,1,607788514|ref=US 101;CA 2|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|23m
+717465,US101-N,607788510|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|3m,1,607788508|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|22m
+716359,US101-N,24794667|ref=US 101;CA 170|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|6m,1,24794617|ref=US 101;CA 170|lanes=5|hov=None|acc=None|toll=None|Hollywood Freeway|25m
+772178,US101-N,55467116|ref=US 101|lanes=5|hov=None|acc=None|toll=None|Ventura Freeway|3m,1,866581538|ref=US 101|lanes=5|hov=None|acc=None|toll=None|Ventura Freeway|16m
+717513,US101-N,26960090|ref=US 101|lanes=5|hov=None|acc=None|toll=None|Ventura Freeway|1m,1,55467453|ref=US 101|lanes=5|hov=None|acc=None|toll=None|Ventura Freeway|19m
+768253,US101-N,607788612|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Ventura Freeway|19m,0,
+764829,US101-N,40399087|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Ventura Freeway|3m,1,184482696|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Ventura Freeway|24m
+764839,US101-N,10733323|ref=US 101|lanes=3|hov=None|acc=None|toll=None|Ventura Freeway|4m,1,122900728|ref=US 101|lanes=3|hov=None|acc=None|toll=None|Ventura Freeway|21m
+764921,US101-N,40097766|ref=US 101|lanes=3|hov=None|acc=None|toll=None|Ventura Freeway|19m,1,122900673|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Ventura Freeway|16m
+776328,US101-S,122900676|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|3m,1,120111282|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Santa Ana Freeway|20m
+717446,US101-S,607788519|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|2m,1,607788520|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|19m
+716339,US101-S,31377403|ref=US 101;CA 2|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|18m,0,
+717472,US101-S,866596939|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|1m,1,866630510|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Hollywood Freeway|17m
+717499,US101-S,607788505|ref=US 101|lanes=5|hov=None|acc=None|toll=None|Ventura Freeway|0m,1,607788521|ref=US 101|lanes=5|hov=None|acc=None|toll=None|Ventura Freeway|19m
+764632,US101-S,864144594|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Ventura Freeway|1m,0,
+765100,US101-S,864144594|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Ventura Freeway|2m,1,607788490|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Ventura Freeway|23m
+764927,US101-S,122900673|ref=US 101|lanes=4|hov=None|acc=None|toll=None|Ventura Freeway|24m,0,
+764937,US101-S,37048285|ref=US 101|lanes=3|hov=None|acc=None|toll=None|Ventura Freeway|5m,1,130624067|ref=US 101|lanes=3|hov=None|acc=None|toll=None|Ventura Freeway|21m
+760473,I105-W,391429229|ref=I 105 West|lanes=4|hov=lanes|acc=None|toll=None|Century Freeway|3m,0,
+763512,I110-N,119401857|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|4m,1,127679259|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|23m
+775825,I110-N,866325800|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|5m,1,607788528|ref=None|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|6m
+763361,I110-N,608121505|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|4m,1,607788528|ref=None|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|7m
+716490,I110-N,608121505|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|2m,2,864946603|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|7m ; 608121506|ref=None|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|10m
+716495,I110-N,864924978|ref=I 110 North|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|0m,2,580342778|ref=I 110 North|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|16m ; 580342775|ref=I 110 South|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|24m
+774704,I110-N,120353798|ref=I 110 North|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|5m,2,581397638|ref=I 110 North|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|12m ; 123413350|ref=I 110 South|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|25m
+763372,I110-N,123413356|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|3m,1,580342772|ref=I 110 North|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|13m
+763720,I110-N,182781527|ref=I 110 North|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|1m,1,580285676|ref=I 110 North|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|13m
+763384,I110-N,38329732|ref=I 110|lanes=6|hov=None|acc=None|toll=None|Harbor Freeway|4m,2,125083385|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|8m ; 238992671|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|21m
+716499,I110-N,38329727|ref=I 110|lanes=6|hov=None|acc=None|toll=None|Harbor Freeway|0m,2,600102707|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|23m ; 600102703|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|24m
+763392,I110-N,120353738|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|0m,1,122855915|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|12m
+763400,I110-N,27807097|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|0m,1,24818675|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|12m
+763408,I110-N,120353787|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|2m,2,123612564|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|9m ; 123612585|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|22m
+763419,I110-N,120353808|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|1m,1,182781597|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|10m
+718164,I110-N,119372895|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|4m,1,122858002|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|10m
+763424,I110-N,148252623|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|7m,2,238992663|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|11m ; 120061089|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|21m
+763429,I110-N,864624177|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|1m,3,238992663|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|14m ; 399276947|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|21m ; 120061089|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|25m
+763434,I110-N,399276943|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|1m,2,173347945|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|15m ; 120061088|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|22m
+774685,I110-N,48118019|ref=CA 110|lanes=3|hov=None|acc=None|toll=None|Harbor Freeway|4m,1,24849455|ref=CA 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|20m
+774658,I110-N,66668841|ref=CA 110|lanes=3|hov=None|acc=None|toll=None|Harbor Freeway|0m,1,579979545|ref=CA 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|19m
+716485,I110-S,182781707|ref=None|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|5m,2,607788525|ref=I 110|lanes=6|hov=None|acc=None|toll=None|Harbor Freeway|8m ; 182781721|ref=None|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|21m
+763621,I110-S,120234003|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|4m,1,580285668|ref=None|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|7m
+763314,I110-S,607788530|ref=None|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|9m,1,866328224|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|8m
+716491,I110-S,609022136|ref=None|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|5m,2,866328225|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|7m ; 608121506|ref=None|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|21m
+716494,I110-S,864934272|ref=I 110 South|lanes=6|hov=None|acc=None|toll=None|Harbor Freeway|20m,3,580342775|ref=I 110 South|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|10m ; 864934271|ref=I 110 South|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|16m ; 580342778|ref=I 110 North|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|23m
+774703,I110-S,125083370|ref=I 110 South|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|1m,2,123413350|ref=I 110 South|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|12m ; 581397638|ref=I 110 North|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|22m
+759418,I110-S,125083370|ref=I 110 South|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|10m,2,123413350|ref=I 110 South|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|12m ; 581397638|ref=I 110 North|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|22m
+759416,I110-S,125083370|ref=I 110 South|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|2m,2,581397638|ref=I 110 North|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|21m ; 123413350|ref=I 110 South|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|23m
+763299,I110-S,125083370|ref=I 110 South|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|6m,2,581397637|ref=None|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|13m ; 27894725|ref=I 105 East|lanes=4|hov=lane|acc=None|toll=None|Century Freeway|17m
+763377,I110-S,580342767|ref=I 110 South|lanes=1|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|6m,1,125083376|ref=I 110 South|lanes=6|hov=None|acc=None|toll=None|Harbor Freeway|7m
+716500,I110-S,38329723|ref=I 110|lanes=6|hov=None|acc=None|toll=None|Harbor Freeway|4m,2,600102703|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|21m ; 600102707|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|25m
+763294,I110-S,27807099|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|5m,1,122855905|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|7m
+763286,I110-S,123612573|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|2m,1,27807116|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|9m
+763275,I110-S,120353779|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|1m,2,123612570|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|11m ; 123612587|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|23m
+763267,I110-S,120353770|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|6m,1,123612593|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|14m
+763259,I110-S,119372899|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|18m,1,119372898|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|13m
+763251,I110-S,148252622|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|23m,3,120061089|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|8m ; 238992663|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|19m ; 864624177|ref=I 110|lanes=4|hov=None|acc=None|toll=None|Harbor Freeway|23m
+718041,I110-S,399276942|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|2m,1,173347948|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|18m
+763246,I110-S,173350231|ref=I 110|lanes=5|hov=None|acc=None|toll=None|Harbor Freeway|2m,1,125083390|ref=None|lanes=2|hov=designated|acc=None|toll=yes|I-110 Metro ExpressLanes|10m
+718166,I110-S,113403570|ref=CA 110|lanes=3|hov=None|acc=None|toll=None|Harbor Freeway|1m,1,148249776|ref=CA 110|lanes=3|hov=None|acc=None|toll=None|Harbor Freeway|20m
+760635,I110-S,148252691|ref=CA 110|lanes=3|hov=None|acc=None|toll=None|Harbor Freeway|1m,1,113403572|ref=CA 110|lanes=3|hov=None|acc=None|toll=None|Harbor Freeway|14m
+760782,SR118-E,70802757|ref=CA 118|lanes=3|hov=None|acc=None|toll=None|Ronald Reagan Freeway|3m,1,70802723|ref=CA 118|lanes=3|hov=None|acc=None|toll=None|Ronald Reagan Freeway|19m
+760765,SR118-E,70802663|ref=CA 118|lanes=3|hov=None|acc=None|toll=None|Ronald Reagan Freeway|2m,0,
+717565,SR118-E,70802699|ref=CA 118|lanes=4|hov=None|acc=None|toll=None|Ronald Reagan Freeway|19m,0,
+766170,SR118-E,123561860|ref=CA 118|lanes=7|hov=lane|acc=None|toll=None|Ronald Reagan Freeway|2m,0,
+760900,SR118-W,70802695|ref=CA 118|lanes=3|hov=None|acc=None|toll=None|Ronald Reagan Freeway|11m,0,
+717580,SR134-E,120231947|ref=CA 134|lanes=5|hov=lane|acc=None|toll=None|Ventura Freeway|1m,1,33590236|ref=CA 134|lanes=5|hov=lane|acc=None|toll=None|Ventura Freeway|17m
+717585,SR134-E,863726232|ref=CA 134|lanes=5|hov=lane|acc=None|toll=None|Ventura Freeway|8m,1,701732101|ref=CA 134|lanes=5|hov=lane|acc=None|toll=None|Ventura Freeway|24m
+718496,SR134-W,123570149|ref=CA 134|lanes=5|hov=lane|acc=None|toll=None|Ventura Freeway|20m,1,119254586|ref=CA 134|lanes=5|hov=lane|acc=None|toll=None|Ventura Freeway|25m
+774204,SR134-W,123570149|ref=CA 134|lanes=5|hov=lane|acc=None|toll=None|Ventura Freeway|17m,1,119254586|ref=CA 134|lanes=5|hov=lane|acc=None|toll=None|Ventura Freeway|24m
+774067,SR134-W,30647277|ref=CA 134|lanes=4|hov=None|acc=None|toll=None|Ventura Freeway|1m,0,
+763995,SR170-N,123585985|ref=CA 170|lanes=4|hov=lane|acc=None|toll=None|Hollywood Freeway|1m,1,4085505|ref=CA 170|lanes=4|hov=lane|acc=None|toll=None|Hollywood Freeway|23m
+768283,I210-E,182794576|ref=I 210|lanes=3|hov=None|acc=None|toll=None|Foothill Freeway|0m,1,182793331|ref=I 210|lanes=3|hov=None|acc=None|toll=None|Foothill Freeway|21m
+770061,I210-E,28842136|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|1m,1,28842234|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|23m
+769819,I210-E,28930094|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|0m,1,156453606|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|24m
+717617,I210-E,25656652|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|0m,1,25656649|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|23m
+717659,I210-E,119961517|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|3m,0,
+717672,I210-E,71757311|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|2m,1,862449628|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|21m
+761191,I210-E,29355090|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|8m,0,
+769772,I210-E,95026977|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|4m,1,52158157|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|22m
+761206,I210-E,156466482|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|2m,0,
+770303,I210-W,182794579|ref=I 210|lanes=3|hov=None|acc=None|toll=None|Foothill Freeway|21m,1,159825807|ref=I 210|lanes=3|hov=None|acc=None|toll=None|Foothill Freeway|20m
+770187,I210-W,28102040|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|4m,0,
+770000,I210-W,28929951|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|8m,1,28929962|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|25m
+717615,I210-W,25656649|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|2m,1,25656652|ref=I 210|lanes=4|hov=None|acc=None|toll=None|Foothill Freeway|24m
+717649,I210-W,24719770|ref=I 210|lanes=6|hov=lane|acc=None|toll=None|Foothill Freeway|5m,0,
+717653,I210-W,48253056|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|17m,0,
+717669,I210-W,71757321|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|17m,0,
+761374,I210-W,38855481|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|1m,1,71760190|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|20m
+717682,I210-W,866614562|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|14m,1,156471838|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|20m
+717688,I210-W,52158191|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|3m,1,52158192|ref=I 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|22m
+718047,I210-W,156471821|ref=CA 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|5m,0,
+767910,I210-W,860943891|ref=CA 210|lanes=4|hov=lane|acc=None|toll=None|Foothill Freeway|15m,1,859301445|ref=CA 210|lanes=4|hov=lane|acc=None|toll=None|Foothill Freeway|19m
+768055,I210-W,35345163|ref=CA 210|lanes=5|hov=lane|acc=None|toll=None|Foothill Freeway|9m,0,
+717713,I405-N,755781582|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|2m,1,772801443|ref=I 405|lanes=6|hov=lane|acc=None|toll=None|San Diego Freeway|21m
+717719,I405-N,757114968|ref=I 405|lanes=6|hov=lane|acc=None|toll=None|San Diego Freeway|7m,1,772801462|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|25m
+717720,I405-N,181978102|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|14m,1,772801461|ref=I 405|lanes=7|hov=lane|acc=None|toll=None|San Diego Freeway|25m
+771877,I405-N,159436647|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|18m,1,124550355|ref=I 405|lanes=4|hov=lane|acc=None|toll=None|San Diego Freeway|20m
+717727,I405-N,159436647|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|21m,1,26967866|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|21m
+761482,I405-N,759217293|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|15m,3,759224243|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|13m ; 159837416|ref=I 405 Truck|lanes=2|hov=None|acc=None|toll=None|None|18m ; 769195654|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|23m
+776844,I405-N,759224243|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|4m,3,159837416|ref=I 405 Truck|lanes=2|hov=None|acc=None|toll=None|None|13m ; 759217293|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|20m ; 769195654|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|24m
+769496,I405-N,49287152|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|4m,1,769195680|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|25m
+717827,I405-N,462257540|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|1m,2,759758434|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|12m ; 761380466|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|20m
+718223,I405-S,5064762|ref=I 405|lanes=5|hov=None|acc=None|toll=None|San Diego Freeway|2m,2,772801404|ref=I 405|lanes=5|hov=None|acc=None|toll=None|San Diego Freeway|8m ; 5064760|ref=I 405|lanes=5|hov=None|acc=None|toll=None|San Diego Freeway|20m
+718232,I405-S,755781591|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|6m,1,27164884|ref=I 405|lanes=6|hov=lane|acc=None|toll=None|San Diego Freeway|23m
+718280,I405-S,771216391|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|1m,1,758006783|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|18m
+776843,I405-S,769195654|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|17m,2,159605400|ref=I 405 Truck|lanes=2|hov=None|acc=None|toll=None|None|14m ; 759224243|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|17m
+764567,I405-S,769195681|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|0m,2,769195679|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|5m ; 759235879|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|20m
+717826,I405-S,761380462|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|2m,1,49436383|ref=I 405|lanes=5|hov=lane|acc=None|toll=None|San Diego Freeway|22m
+763683,I605-N,37891147|ref=I 605|lanes=4|hov=None|acc=None|toll=None|San Gabriel River Freeway|1m,1,149108877|ref=I 605|lanes=4|hov=lane|acc=None|toll=None|San Gabriel River Freeway|15m
+776487,I605-N,124356734|ref=I 605|lanes=4|hov=None|acc=None|toll=None|San Gabriel River Freeway|5m,1,866976945|ref=I 605|lanes=4|hov=None|acc=None|toll=None|San Gabriel River Freeway|24m
+717894,I605-S,42348011|ref=I 605|lanes=5|hov=lane|acc=None|toll=None|San Gabriel River Freeway|3m,0,
+717896,I605-S,158828088|ref=I 605|lanes=5|hov=lane|acc=None|toll=None|San Gabriel River Freeway|1m,1,158828089|ref=I 605|lanes=5|hov=lane|acc=None|toll=None|San Gabriel River Freeway|22m
+774444,I710-N,159436670|ref=I 710|lanes=3|hov=None|acc=None|toll=None|Long Beach Freeway|3m,1,159436663|ref=I 710|lanes=3|hov=None|acc=None|toll=None|Long Beach Freeway|24m
+717966,I710-N,867198593|ref=I 710|lanes=5|hov=None|acc=None|toll=None|Long Beach Freeway|24m,1,867193420|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|22m
+761734,I710-N,863749465|ref=I 710|lanes=5|hov=None|acc=None|toll=None|Long Beach Freeway|8m,2,124356711|ref=I 710|lanes=5|hov=None|acc=None|toll=None|Long Beach Freeway|19m ; 863794513|ref=I 710|lanes=5|hov=None|acc=None|toll=None|Long Beach Freeway|20m
+718151,I710-N,866221697|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|2m,1,5237778|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|22m
+717983,I710-N,26706553|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|6m,1,862565963|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|22m
+776228,I710-N,124356725|ref=I 710|lanes=3|hov=None|acc=None|toll=None|Long Beach Freeway|0m,2,864157781|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|6m ; 148249784|ref=I 710|lanes=3|hov=None|acc=None|toll=None|Long Beach Freeway|22m
+718016,I710-N,124356725|ref=I 710|lanes=3|hov=None|acc=None|toll=None|Long Beach Freeway|3m,2,148249784|ref=I 710|lanes=3|hov=None|acc=None|toll=None|Long Beach Freeway|21m ; 864149479|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|21m
+717963,I710-S,867193420|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|5m,1,867198593|ref=I 710|lanes=5|hov=None|acc=None|toll=None|Long Beach Freeway|24m
+716857,I710-S,866314561|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|8m,0,
+717980,I710-S,5237778|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|1m,1,866221697|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|20m
+761776,I710-S,783790942|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|1m,3,5237778|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|8m ; 866221697|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|20m ; 26706553|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|20m
+718321,I710-S,864174215|ref=I 710|lanes=4|hov=None|acc=None|toll=None|Long Beach Freeway|6m,0,

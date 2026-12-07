@@ -1,0 +1,22 @@
+[load] layer=edges rows=511,539 cols=['u', 'v', 'key', 'reversed', 'route_dir', 'highway', 'ref', 'name', 'oneway', 'lanes', 'maxspeed', 'osmid', 'seq', 'length', 'oneway_implied', 'reversible', 'routes', 'bridge', 'layer', 'turn_lanes', 'lanes_forward', 'lanes_backward', 'turn_lanes_backward', 'turn_lanes_forward', 'hov', 'hov_lanes', 'destination', 'destination_ref', 'placement', 'destination_lanes', 'change_lanes', 'access', 'junction', 'tunnel', 'toll', 'geometry']
+[load] graph rows=85,443 route_cols=['ref', 'routes'] way_col=osmid u/v=True
+[load] segments=85,443 (align 후보 31,457) nodes=84,210
+건너뛴 엣지 1217 / 전체 3143
+같은 노선·방향 센서를 건너뛴 엣지 344 건너뛴 센서 수 378
+기준         이유                         
+PM사이       HOV·유료 way                      92
+           반대차도_align(v1과 다름)              14
+           센서가 경로에서 멂(다른 경로로 우회)          183
+PM사이+경로근처  HOV·유료 way                      70
+           경로가 센서 옆을 지나감(평행 차도/다른 way)    378
+           반대차도_align(v1과 다름)               7
+경로근처       HOV·유료 way                     438
+           경로가 센서 옆을 지나감(평행 차도/다른 way)    167
+           다른 노선 센서가 근처(교차·고가)            406
+           반대 방향 센서가 근처                   671
+           반대차도_align(v1과 다름)              26
+이유
+경로가 센서 옆을 지나감(평행 차도/다른 way)    163
+HOV·유료 way                     119
+센서가 경로에서 멂(다른 경로로 우회)           78
+반대차도_align(v1과 다름)              18

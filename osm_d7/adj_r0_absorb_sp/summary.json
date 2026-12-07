@@ -1,0 +1,42 @@
+{
+  "mode": "absorb",
+  "n_sensors": 1859,
+  "align": {
+    "dist_median": 2.444803003107017,
+    "dist_p90": 6.292239478506231,
+    "dist_max": 22.659392581202717,
+    "n_over_20m": 2,
+    "skipped_by_route": 5,
+    "t_clamped": 0,
+    "clamped_at_junction": 0,
+    "sensors_sharing_node": 290
+  },
+  "physical": {
+    "edges": 2729,
+    "out_deg_counts": {
+      "0": 13,
+      "1": 1281,
+      "2": 359,
+      "3": 140,
+      "4": 43,
+      "5": 11,
+      "6": 3,
+      "7": 7,
+      "8": 2
+    },
+    "no_downstream": 13,
+    "no_upstream": 12,
+    "components": 1,
+    "largest_component": 1859,
+    "by_category": {
+      "same_route_same_dir": 2277,
+      "other_route": 352,
+      "same_route_opp_dir": 100
+    },
+    "path_median_by_category": {
+      "other_route": 2143.0,
+      "same_route_opp_dir": 622.0,
+      "same_route_same_dir": 480.0
+    }
+  }
+}
